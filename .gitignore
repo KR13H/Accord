@@ -62,3 +62,19 @@ accord-mobile/.expo/
 accord-mobile/.npm/
 accord-mobile/.npm-cache/
 accord-mobile/node_modules.bak*/
+
+# Accord Workshop data (never commit)
+workshop.db
+workshop.db-*
+cloud-backend/workshop.db*
+backups/
+
+# Demo data copy and leftovers (made-up, but keep the repo small)
+demo/_to_delete/
+.hypothesis/
+
+# Old app: local dev database and generated output (kept on disk, not in git)
+cloud-backend/ledger.db
+storage/nexus_graphs/
+storage/omni_ingest/
+storage/processed_archives/

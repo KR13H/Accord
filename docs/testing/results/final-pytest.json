@@ -1,0 +1,1346 @@
+{
+ "finished": "2026-12-03 08:36:23",
+ "results": [
+  {
+   "id": "test_everything_needs_login",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.018,
+   "message": ""
+  },
+  {
+   "id": "test_cookie_is_httponly_and_strict",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.009,
+   "message": ""
+  },
+  {
+   "id": "test_wrong_password_and_lockout",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.022,
+   "message": ""
+  },
+  {
+   "id": "test_logout_kills_session",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.006,
+   "message": ""
+  },
+  {
+   "id": "test_businesses_cannot_see_each_other",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.036,
+   "message": ""
+  },
+  {
+   "id": "test_setup_switched_off_without_code",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.004,
+   "message": ""
+  },
+  {
+   "id": "test_only_owner_adds_users",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.018,
+   "message": ""
+  },
+  {
+   "id": "test_password_hash_not_plain",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.001,
+   "message": ""
+  },
+  {
+   "id": "test_purchase_use_adjust",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.026,
+   "message": ""
+  },
+  {
+   "id": "test_cannot_use_more_than_stock",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.013,
+   "message": ""
+  },
+  {
+   "id": "test_invalid_category_rejected",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.008,
+   "message": ""
+  },
+  {
+   "id": "test_order_payments_and_dues",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.025,
+   "message": ""
+  },
+  {
+   "id": "test_total_cannot_drop_below_paid",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.019,
+   "message": ""
+  },
+  {
+   "id": "test_quote_not_counted_as_due",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.022,
+   "message": ""
+  },
+  {
+   "id": "test_upi_payout_needs_utr_and_blocks_duplicates",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.019,
+   "message": ""
+  },
+  {
+   "id": "test_duplicate_bill_blocked_and_no_proof_flag",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.023,
+   "message": ""
+  },
+  {
+   "id": "test_inactive_worker_cannot_be_paid",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.015,
+   "message": ""
+  },
+  {
+   "id": "test_summary_six_numbers",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.031,
+   "message": ""
+  },
+  {
+   "id": "test_weekly_report_numbers_are_exact",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.079,
+   "message": ""
+  },
+  {
+   "id": "test_owner_can_cancel_payment_and_totals_update",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.048,
+   "message": ""
+  },
+  {
+   "id": "test_cancelled_utr_can_be_entered_again_correctly",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.024,
+   "message": ""
+  },
+  {
+   "id": "test_advance_given_then_taken_back_from_wages",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.028,
+   "message": ""
+  },
+  {
+   "id": "test_price_jump_warning_and_report",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.023,
+   "message": ""
+  },
+  {
+   "id": "test_pay_shop_directly_on_stock_in",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.029,
+   "message": ""
+  },
+  {
+   "id": "test_change_password_logs_out_other_devices",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.027,
+   "message": ""
+  },
+  {
+   "id": "test_owner_switches_off_staff",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.02,
+   "message": ""
+  },
+  {
+   "id": "test_accountant_export_csv",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.041,
+   "message": ""
+  },
+  {
+   "id": "test_upgrade_from_old_payouts_table_keeps_rows",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.056,
+   "message": ""
+  },
+  {
+   "id": "test_session_check_never_errors",
+   "module": "test_ws_api",
+   "category": "Integration (API)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.04,
+   "message": ""
+  },
+  {
+   "id": "test_parallel_payments_cannot_overpay",
+   "module": "test_ws_concurrency",
+   "category": "Reliability (concurrency)",
+   "description": "50 phones record ₹1,000 on a ₹10,000 order at the same instant: exactly 10 succeed, balance ends at ₹0, never below.",
+   "outcome": "passed",
+   "duration_s": 0.251,
+   "message": ""
+  },
+  {
+   "id": "test_parallel_stock_use_cannot_go_negative",
+   "module": "test_ws_concurrency",
+   "category": "Reliability (concurrency)",
+   "description": "40 parallel 'use 1 unit' requests on 10 units in stock: exactly 10 succeed and stock ends at 0, never negative.",
+   "outcome": "passed",
+   "duration_s": 0.246,
+   "message": ""
+  },
+  {
+   "id": "test_parallel_same_utr_logged_once",
+   "module": "test_ws_concurrency",
+   "category": "Reliability (concurrency)",
+   "description": "20 parallel payouts with the SAME UPI reference: exactly 1 is saved, the rest get 409, and no crashes (500).",
+   "outcome": "passed",
+   "duration_s": 0.205,
+   "message": ""
+  },
+  {
+   "id": "test_parallel_cancel_same_entry_once",
+   "module": "test_ws_concurrency",
+   "category": "Reliability (concurrency)",
+   "description": "10 parallel 'cancel entry' clicks on one payment: exactly 1 succeeds, the rest say 'already cancelled'.",
+   "outcome": "passed",
+   "duration_s": 0.197,
+   "message": ""
+  },
+  {
+   "id": "test_parallel_advance_deduction_cannot_exceed_advance",
+   "module": "test_ws_concurrency",
+   "category": "Reliability (concurrency)",
+   "description": "15 parallel wage payments each taking back ₹1,000 from a ₹5,000 advance: at most 5 succeed, advance never negative.",
+   "outcome": "passed",
+   "duration_s": 0.208,
+   "message": ""
+  },
+  {
+   "id": "test_mixed_chaos_load_keeps_data_consistent",
+   "module": "test_ws_concurrency",
+   "category": "Reliability (concurrency)",
+   "description": "20 users × 40 random actions at once (orders, payments, stock, payouts, reports): zero crashes, DB passes integrity check, every balance and stock adds up.",
+   "outcome": "passed",
+   "duration_s": 2.258,
+   "message": ""
+  },
+  {
+   "id": "test_parallel_logins_no_crash",
+   "module": "test_ws_concurrency",
+   "category": "Reliability (concurrency)",
+   "description": "30 people logging in at the same moment: all succeed, no 'database locked' crashes.",
+   "outcome": "passed",
+   "duration_s": 0.447,
+   "message": ""
+  },
+  {
+   "id": "test_dockerfile_runs_as_non_root_and_copies_only_workshop_code",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "Docker image runs as a normal user and copies only the workshop files (no old Accord code or data).",
+   "outcome": "passed",
+   "duration_s": 0.006,
+   "message": ""
+  },
+  {
+   "id": "test_server_start_command_avoids_websockets_clash",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "Docker CMD and the deploy guide start uvicorn with --ws none (the old repo's 'websockets' folder breaks auto-detection).",
+   "outcome": "passed",
+   "duration_s": 0.003,
+   "message": ""
+  },
+  {
+   "id": "test_compose_isolates_the_app",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "docker-compose: app is not exposed to the internet, read-only filesystem, no privilege escalation, memory capped.",
+   "outcome": "passed",
+   "duration_s": 0.001,
+   "message": ""
+  },
+  {
+   "id": "test_caddy_limits_body_and_hides_server",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "Caddy caps request size and removes the Server header.",
+   "outcome": "passed",
+   "duration_s": 0.001,
+   "message": ""
+  },
+  {
+   "id": "test_secrets_and_databases_not_tracked_by_git",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "No .env file or workshop database is tracked by git; .gitignore covers them.",
+   "outcome": "passed",
+   "duration_s": 0.008,
+   "message": ""
+  },
+  {
+   "id": "test_requirements_are_minimal",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "The hosted server needs only fastapi + uvicorn (small attack surface).",
+   "outcome": "passed",
+   "duration_s": 0.001,
+   "message": ""
+  },
+  {
+   "id": "test_slim_server_loads_no_old_accord_modules",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "Importing the slim server pulls in none of the old Accord modules (main, services, routers...).",
+   "outcome": "passed",
+   "duration_s": 0.236,
+   "message": ""
+  },
+  {
+   "id": "test_deploy_guide_step0_command_actually_starts",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "Smoke: the exact 'run on your Mac' command from DEPLOY-FREE.md starts the server from cloud-backend and /healthz answers.",
+   "outcome": "passed",
+   "duration_s": 0.457,
+   "message": ""
+  },
+  {
+   "id": "test_backup_creates_restorable_copy_and_keeps_last_n",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "backup.py makes a gzip copy that restores with all data and passes integrity check; keeps only the newest N.",
+   "outcome": "passed",
+   "duration_s": 0.128,
+   "message": ""
+  },
+  {
+   "id": "test_owner_cli_handles_duplicate_and_weak_input",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "The 'create owner' terminal command explains duplicates and weak passwords in plain words instead of crashing.",
+   "outcome": "passed",
+   "duration_s": 0.295,
+   "message": ""
+  },
+  {
+   "id": "test_smoke_script_passes_against_live_server",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "Smoke: deploy/workshop/smoke_test.py (run after every deploy) passes 11/11 against a freshly started real server.",
+   "outcome": "passed",
+   "duration_s": 0.534,
+   "message": ""
+  },
+  {
+   "id": "test_rate_limits_configurable_for_demo_day",
+   "module": "test_ws_config",
+   "category": "Deployment / config",
+   "description": "Rate limits can be raised for a demo (WORKSHOP_RATE_LOGIN=60/60) without code changes; defaults stay strict.",
+   "outcome": "passed",
+   "duration_s": 0.458,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_materials",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz POST /materials: 250 random/hostile JSON bodies, server never crashes.",
+   "outcome": "passed",
+   "duration_s": 1.3,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_customers",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz POST /customers: 250 random/hostile JSON bodies, server never crashes.",
+   "outcome": "passed",
+   "duration_s": 1.026,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_orders",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz POST /orders: 250 random/hostile JSON bodies, server never crashes.",
+   "outcome": "passed",
+   "duration_s": 1.063,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_workers",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz POST /workers: 250 random/hostile JSON bodies, server never crashes.",
+   "outcome": "passed",
+   "duration_s": 1.141,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_payouts",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz POST /payouts: 250 random/hostile JSON bodies, server never crashes.",
+   "outcome": "passed",
+   "duration_s": 1.639,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_orders_id_payments",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz POST /orders/1/payments: 250 random/hostile JSON bodies, server never crashes.",
+   "outcome": "passed",
+   "duration_s": 0.841,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_materials_id_moves",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz POST /materials/1/moves: 250 random/hostile JSON bodies, server never crashes.",
+   "outcome": "passed",
+   "duration_s": 1.086,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_auth_users",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz POST /auth/users: 250 random/hostile JSON bodies, server never crashes.",
+   "outcome": "passed",
+   "duration_s": 1.042,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_auth_password",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz POST /auth/password: 250 random/hostile JSON bodies, server never crashes.",
+   "outcome": "passed",
+   "duration_s": 0.883,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_payouts_id_void",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz POST /payouts/1/void: 250 random/hostile JSON bodies, server never crashes.",
+   "outcome": "passed",
+   "duration_s": 0.847,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_patch_material",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz PATCH /materials/{id}: 250 random/hostile bodies, never a crash.",
+   "outcome": "passed",
+   "duration_s": 1.141,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_patch_order",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz PATCH /orders/{id}: 250 random/hostile bodies, never a crash.",
+   "outcome": "passed",
+   "duration_s": 1.06,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_query_strings",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz query strings on every GET endpoint: 300 random combinations, never a crash.",
+   "outcome": "passed",
+   "duration_s": 0.708,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_raw_bytes",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Send 300 random raw byte bodies (broken JSON, binary junk) to a write endpoint: never a crash.",
+   "outcome": "passed",
+   "duration_s": 0.43,
+   "message": ""
+  },
+  {
+   "id": "test_fuzz_patch_worker",
+   "module": "test_ws_fuzz",
+   "category": "Security (fuzzing)",
+   "description": "Fuzz PATCH /workers/{id}: 250 random/hostile bodies, never a crash.",
+   "outcome": "passed",
+   "duration_s": 1.003,
+   "message": ""
+  },
+  {
+   "id": "test_every_private_endpoint_requires_login",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Every API route (found automatically from the app) refuses anonymous callers with 401.",
+   "outcome": "passed",
+   "duration_s": 0.054,
+   "message": ""
+  },
+  {
+   "id": "test_forged_and_malformed_session_tokens_rejected",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Random, empty, very long and SQL-shaped session cookies/headers all get 401.",
+   "outcome": "passed",
+   "duration_s": 0.055,
+   "message": ""
+  },
+  {
+   "id": "test_expired_session_rejected",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "A session past its expiry time stops working.",
+   "outcome": "passed",
+   "duration_s": 0.013,
+   "message": ""
+  },
+  {
+   "id": "test_tokens_and_passwords_never_stored_plain",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "The database holds no raw session token and no plain password (only salted PBKDF2 hashes).",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_login_sets_fresh_token_no_session_fixation",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "A cookie planted before login is replaced by a brand-new random token (no session fixation).",
+   "outcome": "passed",
+   "duration_s": 0.009,
+   "message": ""
+  },
+  {
+   "id": "test_switched_off_user_loses_access_immediately",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "When the owner switches a staff login off, its open session dies and it can't log in again.",
+   "outcome": "passed",
+   "duration_s": 0.022,
+   "message": ""
+  },
+  {
+   "id": "test_same_answer_for_unknown_user_and_wrong_password",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Unknown username and wrong password give the identical status and message (no username guessing).",
+   "outcome": "passed",
+   "duration_s": 0.013,
+   "message": ""
+  },
+  {
+   "id": "test_login_timing_does_not_reveal_usernames",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Login takes the same time for unknown users and real users with a wrong password (timing attack).",
+   "outcome": "passed",
+   "duration_s": 0.45,
+   "message": ""
+  },
+  {
+   "id": "test_lockout_after_five_wrong_passwords",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Five wrong passwords lock that account (from that attacker) for 15 minutes.",
+   "outcome": "passed",
+   "duration_s": 0.03,
+   "message": ""
+  },
+  {
+   "id": "test_attacker_cannot_lock_owner_out_from_another_ip",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "An attacker's wrong passwords from their IP must not lock the real owner out on his own phone (lockout DoS).",
+   "outcome": "passed",
+   "duration_s": 0.039,
+   "message": ""
+  },
+  {
+   "id": "test_distributed_guessing_still_locks_account",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Guessing from many IPs (botnet) still locks the account after enough total failures.",
+   "outcome": "passed",
+   "duration_s": 0.369,
+   "message": ""
+  },
+  {
+   "id": "test_setup_disabled_without_code_and_unicode_safe",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Owner setup is off without WORKSHOP_SETUP_CODE; with it, wrong or non-English codes are refused cleanly (no crash).",
+   "outcome": "passed",
+   "duration_s": 0.012,
+   "message": ""
+  },
+  {
+   "id": "test_common_and_username_passwords_refused",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Very common passwords and password = username are refused when creating logins or changing passwords.",
+   "outcome": "passed",
+   "duration_s": 0.014,
+   "message": ""
+  },
+  {
+   "id": "test_password_change_cannot_be_brute_forced",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "With a stolen session, guessing the current password in 'change password' is stopped after 5 tries.",
+   "outcome": "passed",
+   "duration_s": 0.04,
+   "message": ""
+  },
+  {
+   "id": "test_other_business_cannot_touch_my_data",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Business B gets 'not found' for every one of business A's records (read and write), and A's data is unchanged.",
+   "outcome": "passed",
+   "duration_s": 0.091,
+   "message": ""
+  },
+  {
+   "id": "test_staff_blocked_from_owner_actions",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Staff get 403 for: cancel entries, accountant export, list/add/switch-off logins.",
+   "outcome": "passed",
+   "duration_s": 0.02,
+   "message": ""
+  },
+  {
+   "id": "test_staff_cannot_lower_what_a_customer_owes",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Staff can't change an order's total or cancel it (a classic way to pocket a customer's cash); owner can.",
+   "outcome": "passed",
+   "duration_s": 0.031,
+   "message": ""
+  },
+  {
+   "id": "test_no_role_escalation",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Nobody can create an 'admin' role or make themselves owner through extra fields.",
+   "outcome": "passed",
+   "duration_s": 0.006,
+   "message": ""
+  },
+  {
+   "id": "test_mass_assignment_ignored",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Extra fields (business_id, id, current_stock, created_by, voided_at) in requests are ignored.",
+   "outcome": "passed",
+   "duration_s": 0.034,
+   "message": ""
+  },
+  {
+   "id": "test_sql_injection_in_every_text_field",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "SQL injection payloads in every text field are stored as plain text; no table is dropped, nothing crashes.",
+   "outcome": "passed",
+   "duration_s": 0.369,
+   "message": ""
+  },
+  {
+   "id": "test_sql_injection_in_query_and_path_params",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Injection in query strings and URL paths gives 404/422, never a crash or extra data.",
+   "outcome": "passed",
+   "duration_s": 0.242,
+   "message": ""
+  },
+  {
+   "id": "test_stored_xss_returned_as_data_not_html",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Script tags in names are returned as JSON text (never HTML), and pages carry a strict CSP that blocks inline scripts.",
+   "outcome": "passed",
+   "duration_s": 0.083,
+   "message": ""
+  },
+  {
+   "id": "test_frontend_has_no_raw_html_sinks",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Static check: workshop screens never use dangerouslySetInnerHTML, innerHTML, eval or new Function.",
+   "outcome": "passed",
+   "duration_s": 0.015,
+   "message": ""
+  },
+  {
+   "id": "test_csv_export_neutralises_formulas",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Names starting with = + - @ tab or CR become plain text in the accountant CSV (spreadsheet formula injection).",
+   "outcome": "passed",
+   "duration_s": 0.344,
+   "message": ""
+  },
+  {
+   "id": "test_control_characters_and_blank_names_refused",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Names that are blank/whitespace or contain hidden control characters (null byte etc.) are refused.",
+   "outcome": "passed",
+   "duration_s": 0.024,
+   "message": ""
+  },
+  {
+   "id": "test_hindi_and_emoji_names_allowed",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Real Indian names work: Hindi, Punjabi, Urdu and emoji are stored and returned exactly.",
+   "outcome": "passed",
+   "duration_s": 0.036,
+   "message": ""
+  },
+  {
+   "id": "test_huge_numbers_refused_not_crash",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Absurd amounts (₹10^17, 10^30) and quantities are refused with 422, never a server crash.",
+   "outcome": "passed",
+   "duration_s": 0.082,
+   "message": ""
+  },
+  {
+   "id": "test_nan_and_infinity_refused",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "NaN / Infinity sent as numbers are refused.",
+   "outcome": "passed",
+   "duration_s": 0.03,
+   "message": ""
+  },
+  {
+   "id": "test_fractions_of_a_paisa_refused",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Amounts below one paisa or with more than 2 decimals (₹0.001) are refused, so no ₹0 payments get recorded.",
+   "outcome": "passed",
+   "duration_s": 0.041,
+   "message": ""
+  },
+  {
+   "id": "test_tiny_quantities_refused",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Quantities with more than 3 decimals (0.0001) are refused instead of silently saved as 0.",
+   "outcome": "passed",
+   "duration_s": 0.019,
+   "message": ""
+  },
+  {
+   "id": "test_negative_and_zero_values_refused",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Negative or zero amounts and quantities are refused everywhere.",
+   "outcome": "passed",
+   "duration_s": 0.052,
+   "message": ""
+  },
+  {
+   "id": "test_future_and_ancient_dates_refused",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Payments dated in the future (or before 2000) are refused, so nobody can pre-date money into next week's report.",
+   "outcome": "passed",
+   "duration_s": 0.041,
+   "message": ""
+  },
+  {
+   "id": "test_payment_on_quote_refused",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Money can't be recorded against a quote (it must be confirmed first), so totals never disagree with dues.",
+   "outcome": "passed",
+   "duration_s": 0.023,
+   "message": ""
+  },
+  {
+   "id": "test_overlong_and_wrong_type_inputs",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Too-long text, wrong types and malformed JSON get 422, never 500.",
+   "outcome": "passed",
+   "duration_s": 0.017,
+   "message": ""
+  },
+  {
+   "id": "test_phone_and_upi_formats_checked",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Phone numbers and UPI IDs must look real (digits/+ for phone, name@bank for UPI).",
+   "outcome": "passed",
+   "duration_s": 0.023,
+   "message": ""
+  },
+  {
+   "id": "test_security_headers_on_every_kind_of_response",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "CSP, nosniff, frame-deny, no-referrer appear on page, API, 401, 404 and 422 responses.",
+   "outcome": "passed",
+   "duration_s": 0.015,
+   "message": ""
+  },
+  {
+   "id": "test_internal_errors_leak_nothing",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "If something crashes, the response is a plain 'Internal Server Error' with no code, paths or SQL.",
+   "outcome": "passed",
+   "duration_s": 0.009,
+   "message": ""
+  },
+  {
+   "id": "test_csrf_simple_requests_rejected",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Cross-site forms can't post data: non-JSON bodies (text/plain, form) are refused; cookie is SameSite=Strict.",
+   "outcome": "passed",
+   "duration_s": 0.025,
+   "message": ""
+  },
+  {
+   "id": "test_cookie_flags",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Login cookie is HttpOnly, SameSite=Strict, scoped to the API path, and Secure behind HTTPS.",
+   "outcome": "passed",
+   "duration_s": 0.015,
+   "message": ""
+  },
+  {
+   "id": "test_no_cors_for_other_websites",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Other websites get no CORS permission, so their scripts can't read Workshop data.",
+   "outcome": "passed",
+   "duration_s": 0.045,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/workshop.db]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/data/workshop.db]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/.env]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/assets/../workshop.db]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.011,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/assets/%2e%2e/workshop.db]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/assets/..%2fworkshop.db]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/workshop/..%2f..%2fworkshop.db]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.011,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/assets/%2e%2e%2f%2e%2e%2fetc%2fpasswd]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/workshop/../../../../etc/passwd]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.045,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/assets/....//....//workshop.db]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/static/../workshop.db]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.009,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/backups/]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_path_traversal_cannot_reach_database[/.git/config]",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Path tricks can't download the database, .env, backups or system files.",
+   "outcome": "passed",
+   "duration_s": 0.009,
+   "message": ""
+  },
+  {
+   "id": "test_docs_and_schema_hidden",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "API docs and schema (/docs, /redoc, /openapi.json) are not published.",
+   "outcome": "passed",
+   "duration_s": 0.012,
+   "message": ""
+  },
+  {
+   "id": "test_unusual_http_methods_refused",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "TRACE/PUT/DELETE on API routes are refused (405/404), nothing is deleted.",
+   "outcome": "passed",
+   "duration_s": 0.011,
+   "message": ""
+  },
+  {
+   "id": "test_oversized_request_body_refused",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "A 2 MB request body is refused with 413 by the app itself (not only by Caddy).",
+   "outcome": "passed",
+   "duration_s": 0.003,
+   "message": ""
+  },
+  {
+   "id": "test_spoofed_forwarded_for_cannot_dodge_rate_limit",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "Faking X-Forwarded-For can't dodge the login rate limit: the address added by our own proxy (last hop) is used.",
+   "outcome": "passed",
+   "duration_s": 0.037,
+   "message": ""
+  },
+  {
+   "id": "test_health_check_reveals_nothing",
+   "module": "test_ws_security",
+   "category": "Security (DAST)",
+   "description": "/healthz says only 'ok': no version, paths or database details.",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_health_and_no_docs",
+   "module": "test_ws_server",
+   "category": "Integration (server)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.018,
+   "message": ""
+  },
+  {
+   "id": "test_security_headers_and_no_cache",
+   "module": "test_ws_server",
+   "category": "Integration (server)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.01,
+   "message": ""
+  },
+  {
+   "id": "test_login_rate_limit",
+   "module": "test_ws_server",
+   "category": "Integration (server)",
+   "description": "",
+   "outcome": "passed",
+   "duration_s": 0.062,
+   "message": ""
+  },
+  {
+   "id": "test_sim_runs_13_weeks_without_server_errors",
+   "module": "test_ws_simulation",
+   "category": "Simulation (business E2E)",
+   "description": "The whole 13-week business runs through the API with zero server errors (no 500s).",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_sim_scale_is_realistic",
+   "module": "test_ws_simulation",
+   "category": "Simulation (business E2E)",
+   "description": "Scale check: 45 workers, 30 materials, 25 customers, dozens of orders, hundreds of payouts and payments.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_sim_weekly_report_matches_shadow_ledger_every_week",
+   "module": "test_ws_simulation",
+   "category": "Simulation (business E2E)",
+   "description": "Every Saturday for 13 weeks, every weekly-report number equals the independent shadow ledger exactly.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_sim_home_screen_numbers_exact",
+   "module": "test_ws_simulation",
+   "category": "Simulation (business E2E)",
+   "description": "Home screen's 6 numbers and stock value equal the shadow ledger every Saturday (to the paisa).",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_sim_stock_and_advances_exact_per_item",
+   "module": "test_ws_simulation",
+   "category": "Simulation (business E2E)",
+   "description": "Every material's stock and every worker's pending advance match the shadow ledger every week.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_sim_fraud_and_mistake_scenarios_handled",
+   "module": "test_ws_simulation",
+   "category": "Simulation (business E2E)",
+   "description": "Every fraud/mistake scenario (reused UPI, duplicate bill, staff cancel/export, lowering totals, ghost worker, overpayment, future date, old session) is blocked; legitimate owner corrections work.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_sim_count_fix_theft_visible_in_report",
+   "module": "test_ws_simulation",
+   "category": "Simulation (business E2E)",
+   "description": "A supervisor quietly lowering the ply count shows up in that week's report: what, how much, value, and who.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_sim_business_rules_never_broken",
+   "module": "test_ws_simulation",
+   "category": "Simulation (business E2E)",
+   "description": "No order is ever paid more than its total, no stock goes negative, no advance goes negative.",
+   "outcome": "passed",
+   "duration_s": 0.001,
+   "message": ""
+  },
+  {
+   "id": "test_sim_monthly_exports_add_up",
+   "module": "test_ws_simulation",
+   "category": "Simulation (business E2E)",
+   "description": "Accountant CSV for Sep, Oct, Nov: money in and money out totals equal the shadow ledger exactly.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_to_paise_half_up",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "to_paise rounds half-up to the paisa (₹2.675 -> 268 paise, ₹0.005 -> 1 paisa), no float error.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_to_rupees",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "to_rupees converts paise to rupees with 2 decimals.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_paise_round_trip_property",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Property: any paise amount up to ₹1 lakh crore survives rupees->paise->rupees exactly (2,000 random cases).",
+   "outcome": "passed",
+   "duration_s": 0.472,
+   "message": ""
+  },
+  {
+   "id": "test_qty_rounding",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Quantities are kept to 3 decimals, half-up.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_csv_safe_property",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Property: no exported text cell can start a spreadsheet formula (= + @ tab, or - not followed by a digit).",
+   "outcome": "passed",
+   "duration_s": 0.376,
+   "message": ""
+  },
+  {
+   "id": "test_csv_safe_keeps_numbers",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Negative amounts like -800.00 stay numbers in the CSV.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_password_hash_salted_and_verifiable",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Same password gives different hashes (random salt); verify works; tampered or malformed hashes fail safely.",
+   "outcome": "passed",
+   "duration_s": 0.001,
+   "message": ""
+  },
+  {
+   "id": "test_real_round_count",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Production PBKDF2 setting is 310,000 rounds (OWASP 2023 guidance for PBKDF2-SHA256).",
+   "outcome": "passed",
+   "duration_s": 0.051,
+   "message": ""
+  },
+  {
+   "id": "test_token_hash_is_sha256",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Session tokens are stored as SHA-256 hex (64 chars), never as the token itself.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_ist_today_matches_india_clock",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "'Today' is India's date (UTC+5:30), so night entries land on the right day.",
+   "outcome": "passed",
+   "duration_s": 0.0,
+   "message": ""
+  },
+  {
+   "id": "test_schema_idempotent",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Creating/upgrading the schema 3 times in a row is safe and creates every table.",
+   "outcome": "passed",
+   "duration_s": 0.054,
+   "message": ""
+  },
+  {
+   "id": "test_performance_indexes_exist",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Indexes exist for the hot queries: payments by business+date, stock moves by business+date, sessions by user.",
+   "outcome": "passed",
+   "duration_s": 0.047,
+   "message": ""
+  },
+  {
+   "id": "test_week_boundaries",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Weekly report counts day 1 and day 7 of the week, and excludes the day before and the day after.",
+   "outcome": "passed",
+   "duration_s": 0.046,
+   "message": ""
+  },
+  {
+   "id": "test_advances_pending_ignores_cancelled",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Pending advance = advances given − taken back from wages, ignoring cancelled entries.",
+   "outcome": "passed",
+   "duration_s": 0.048,
+   "message": ""
+  },
+  {
+   "id": "test_stock_value_rounds_half_up",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Stock value is exact to the paisa: 2.5 cu ft × ₹10.01 = ₹25.03 (half-up), not ₹25.02 from float rounding.",
+   "outcome": "passed",
+   "duration_s": 0.052,
+   "message": ""
+  },
+  {
+   "id": "test_report_bought_value_exact",
+   "module": "test_ws_unit",
+   "category": "Unit",
+   "description": "Weekly 'bought' value is exact to the paisa (sum of qty × price, half-up), not float-rounded.",
+   "outcome": "passed",
+   "duration_s": 0.053,
+   "message": ""
+  }
+ ]
+}

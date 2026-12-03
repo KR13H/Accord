@@ -1,0 +1,39 @@
+{
+ "tool": "Playwright + Chrome",
+ "viewports": [
+  "390x844 (iPhone 13 Pro)",
+  "1280x800 (Galaxy Tab S7 landscape)"
+ ],
+ "baseline_run": {
+  "result": "passed 11/11 journeys (Dec 3, before hardening)"
+ },
+ "final_run": {
+  "result": "passed",
+  "steps": [
+   "Login: wrong password shows plain error; right password opens Home",
+   "Add a material (teak, cu ft, supplier)",
+   "Stock in at a 20% higher price: live price warning shown",
+   "Pay the shop by UPI on stock-in: 3-digit UTR refused, 12-digit accepted",
+   "Use stock: Low tag appears",
+   "Fix count lower (theft scenario) saves and shows new stock",
+   "Add customer + order from the order form",
+   "Overpayment (₹60,000 on ₹54,000) refused with plain message",
+   "Future date (2099) blocked by the phone's date picker; nothing saved",
+   "Two payments recorded; balance updates",
+   "Owner cancels a payment: 2-letter reason refused, real reason accepted, shown crossed out",
+   "Add worker; cash advance shows 'No proof' tag",
+   "Wage with advance taken back; duplicate UPI reference refused",
+   "Home 6 numbers exactly match what was entered",
+   "Weekly report: collect, price jump, cancelled entries, stock removed by count fix",
+   "Accountant CSV downloaded and contents verified",
+   "Switch to Hindi: report and Home in Hindi",
+   "Owner adds staff login: short password refused",
+   "Log out; staff logs in: no Cancel buttons, no export",
+   "Tablet landscape (Galaxy Tab size) layout loads"
+  ],
+  "console_messages": [
+   "401 from the deliberate wrong-password step",
+   "409 from the deliberate duplicate-UTR step"
+  ]
+ }
+}

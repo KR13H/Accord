@@ -1,0 +1,23 @@
+[
+ {
+  "seed": 1,
+  "tests": 15,
+  "passed": 15,
+  "examples_per_endpoint": "250-300",
+  "approx_requests": 3700
+ },
+ {
+  "seed": 42,
+  "tests": 15,
+  "passed": 15,
+  "examples_per_endpoint": "250-300",
+  "approx_requests": 3700
+ },
+ {
+  "seed": 9001,
+  "tests": 15,
+  "passed": 15,
+  "examples_per_endpoint": "250-300",
+  "approx_requests": 3700
+ }
+]

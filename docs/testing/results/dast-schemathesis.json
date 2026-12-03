@@ -1,0 +1,149 @@
+{
+ "baseline": {
+  "label": "baseline",
+  "generated_requests": 2806,
+  "by_check": {
+   "Undocumented status code": [
+    "GET /api/v1/workshop/export.csv",
+    "GET /api/v1/workshop/materials/{material_id}/moves",
+    "GET /api/v1/workshop/orders/{order_id}",
+    "PATCH /api/v1/workshop/auth/users/{user_id}",
+    "PATCH /api/v1/workshop/materials/{material_id}",
+    "PATCH /api/v1/workshop/orders/{order_id}",
+    "PATCH /api/v1/workshop/workers/{worker_id}",
+    "POST /api/v1/workshop/auth/login",
+    "POST /api/v1/workshop/auth/setup",
+    "POST /api/v1/workshop/auth/users",
+    "POST /api/v1/workshop/customers",
+    "POST /api/v1/workshop/materials",
+    "POST /api/v1/workshop/materials/{material_id}/moves",
+    "POST /api/v1/workshop/orders",
+    "POST /api/v1/workshop/orders/{order_id}/payments",
+    "POST /api/v1/workshop/payments/{payment_id}/void",
+    "POST /api/v1/workshop/payouts",
+    "POST /api/v1/workshop/payouts/{payout_id}/void",
+    "POST /api/v1/workshop/workers",
+    "Stateful tests"
+   ],
+   "Allow header mismatch": [
+    "GET /api/v1/workshop/auth/users",
+    "GET /api/v1/workshop/orders",
+    "GET /api/v1/workshop/payouts",
+    "POST /api/v1/workshop/customers",
+    "POST /api/v1/workshop/materials",
+    "POST /api/v1/workshop/workers"
+   ],
+   "Schema-valid request rejected": [
+    "PATCH /api/v1/workshop/auth/users/{user_id}",
+    "PATCH /api/v1/workshop/orders/{order_id}",
+    "PATCH /api/v1/workshop/workers/{worker_id}",
+    "POST /api/v1/workshop/materials",
+    "POST /api/v1/workshop/materials/{material_id}/moves",
+    "POST /api/v1/workshop/orders",
+    "POST /api/v1/workshop/orders/{order_id}/payments",
+    "POST /api/v1/workshop/payouts",
+    "Stateful tests"
+   ],
+   "Server error": [
+    "GET /api/v1/workshop/export.csv",
+    "GET /api/v1/workshop/orders/{order_id}",
+    "PATCH /api/v1/workshop/orders/{order_id}",
+    "PATCH /api/v1/workshop/workers/{worker_id}",
+    "POST /api/v1/workshop/materials",
+    "POST /api/v1/workshop/materials/{material_id}/moves",
+    "POST /api/v1/workshop/payouts",
+    "Stateful tests"
+   ],
+   "Undocumented Content-Type": [
+    "GET /api/v1/workshop/export.csv"
+   ],
+   "Schema-violating request accepted": [
+    "GET /api/v1/workshop/reports/weekly"
+   ],
+   "Response violates schema": [
+    "PATCH /api/v1/workshop/auth/users/{user_id}",
+    "PATCH /api/v1/workshop/orders/{order_id}",
+    "POST /api/v1/workshop/materials/{material_id}/moves",
+    "POST /api/v1/workshop/orders/{order_id}/payments",
+    "POST /api/v1/workshop/payouts"
+   ]
+  },
+  "server_exceptions": {
+   "OverflowError: Python int too large to convert to SQLite INTEGER": 241,
+   "sqlite3.IntegrityError: NOT NULL constraint failed: fw_workers.active": 64,
+   "sqlite3.IntegrityError: NOT NULL constraint failed: fw_orders.status": 47,
+   "sqlite3.IntegrityError: NOT NULL constraint failed: fw_orders.title": 19,
+   "sqlite3.IntegrityError: NOT NULL constraint failed: fw_orders.stage": 16,
+   "sqlite3.IntegrityError: NOT NULL constraint failed: fw_workers.pay_type": 9,
+   "sqlite3.IntegrityError: NOT NULL constraint failed: fw_workers.name": 5,
+   "ValueError: year 0 is out of range": 4,
+   "sqlite3.IntegrityError: NOT NULL constraint failed: fw_workers.trade": 3,
+   "sqlite3.IntegrityError: NOT NULL constraint failed: fw_materials.archived": 1
+  },
+  "server_exception_total": 505
+ },
+ "final": {
+  "label": "final",
+  "generated_requests": 2562,
+  "by_check": {
+   "Undocumented status code": [
+    "GET /api/v1/workshop/materials/{material_id}/moves",
+    "GET /api/v1/workshop/orders/{order_id}",
+    "PATCH /api/v1/workshop/auth/users/{user_id}",
+    "PATCH /api/v1/workshop/orders/{order_id}",
+    "PATCH /api/v1/workshop/workers/{worker_id}",
+    "POST /api/v1/workshop/auth/login",
+    "POST /api/v1/workshop/auth/setup",
+    "POST /api/v1/workshop/auth/users",
+    "POST /api/v1/workshop/customers",
+    "POST /api/v1/workshop/materials",
+    "POST /api/v1/workshop/orders",
+    "POST /api/v1/workshop/orders/{order_id}/payments",
+    "POST /api/v1/workshop/payments/{payment_id}/void",
+    "POST /api/v1/workshop/payouts",
+    "POST /api/v1/workshop/payouts/{payout_id}/void",
+    "POST /api/v1/workshop/workers",
+    "Stateful tests"
+   ],
+   "Schema-valid request rejected": [
+    "GET /api/v1/workshop/export.csv",
+    "GET /api/v1/workshop/reports/weekly",
+    "PATCH /api/v1/workshop/auth/users/{user_id}",
+    "PATCH /api/v1/workshop/materials/{material_id}",
+    "PATCH /api/v1/workshop/orders/{order_id}",
+    "PATCH /api/v1/workshop/workers/{worker_id}",
+    "POST /api/v1/workshop/auth/setup",
+    "POST /api/v1/workshop/auth/users",
+    "POST /api/v1/workshop/customers",
+    "POST /api/v1/workshop/materials",
+    "POST /api/v1/workshop/materials/{material_id}/moves",
+    "POST /api/v1/workshop/orders",
+    "POST /api/v1/workshop/orders/{order_id}/payments",
+    "POST /api/v1/workshop/payments/{payment_id}/void",
+    "POST /api/v1/workshop/payouts",
+    "POST /api/v1/workshop/payouts/{payout_id}/void",
+    "POST /api/v1/workshop/workers"
+   ],
+   "Allow header mismatch": [
+    "GET /api/v1/workshop/auth/users",
+    "GET /api/v1/workshop/materials/{material_id}/moves",
+    "GET /api/v1/workshop/orders",
+    "GET /api/v1/workshop/orders/{order_id}",
+    "GET /api/v1/workshop/payouts",
+    "POST /api/v1/workshop/customers",
+    "POST /api/v1/workshop/materials",
+    "POST /api/v1/workshop/workers"
+   ],
+   "Response violates schema": [
+    "GET /api/v1/workshop/export.csv",
+    "GET /api/v1/workshop/reports/weekly",
+    "PATCH /api/v1/workshop/auth/users/{user_id}",
+    "POST /api/v1/workshop/materials/{material_id}/moves",
+    "POST /api/v1/workshop/payouts",
+    "Stateful tests"
+   ]
+  },
+  "server_exceptions": {},
+  "server_exception_total": 0
+ }
+}

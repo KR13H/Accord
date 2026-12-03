@@ -1,0 +1,278 @@
+{
+ "weeks": [
+  {
+   "week_end": "2026-09-05",
+   "checks": 22,
+   "passed": 22,
+   "failed": []
+  },
+  {
+   "week_end": "2026-09-12",
+   "checks": 22,
+   "passed": 22,
+   "failed": []
+  },
+  {
+   "week_end": "2026-09-19",
+   "checks": 22,
+   "passed": 22,
+   "failed": []
+  },
+  {
+   "week_end": "2026-09-26",
+   "checks": 22,
+   "passed": 22,
+   "failed": []
+  },
+  {
+   "week_end": "2026-10-03",
+   "checks": 22,
+   "passed": 20,
+   "failed": [
+    "stock used value",
+    "home: stock value"
+   ]
+  },
+  {
+   "week_end": "2026-10-10",
+   "checks": 22,
+   "passed": 21,
+   "failed": [
+    "home: stock value"
+   ]
+  },
+  {
+   "week_end": "2026-10-17",
+   "checks": 22,
+   "passed": 21,
+   "failed": [
+    "home: stock value"
+   ]
+  },
+  {
+   "week_end": "2026-10-24",
+   "checks": 22,
+   "passed": 21,
+   "failed": [
+    "home: stock value"
+   ]
+  },
+  {
+   "week_end": "2026-10-31",
+   "checks": 22,
+   "passed": 21,
+   "failed": [
+    "home: stock value"
+   ]
+  },
+  {
+   "week_end": "2026-11-07",
+   "checks": 22,
+   "passed": 22,
+   "failed": []
+  },
+  {
+   "week_end": "2026-11-14",
+   "checks": 22,
+   "passed": 22,
+   "failed": []
+  },
+  {
+   "week_end": "2026-11-21",
+   "checks": 22,
+   "passed": 21,
+   "failed": [
+    "home: stock value"
+   ]
+  },
+  {
+   "week_end": "2026-11-28",
+   "checks": 22,
+   "passed": 21,
+   "failed": [
+    "stock used value"
+   ]
+  }
+ ],
+ "attacks": [
+  {
+   "day": "2026-09-16",
+   "scenario": "Reused UPI reference (copy-paste of an old payment)",
+   "by": "Pooja",
+   "expected": "409",
+   "got": 409,
+   "blocked": true
+  },
+  {
+   "day": "2026-09-17",
+   "scenario": "8-day-old login session reused",
+   "by": "(old phone)",
+   "expected": "401",
+   "got": 401,
+   "blocked": true
+  },
+  {
+   "day": "2026-09-23",
+   "scenario": "Use 500 cft teak (far more than in stock)",
+   "by": "Vikram",
+   "expected": "422",
+   "got": 422,
+   "blocked": true
+  },
+  {
+   "day": "2026-09-30",
+   "scenario": "Staff tries to cancel a customer payment",
+   "by": "Pooja",
+   "expected": "403",
+   "got": 403,
+   "blocked": true
+  },
+  {
+   "day": "2026-09-30",
+   "scenario": "Staff tries to download the accountant export",
+   "by": "Pooja",
+   "expected": "403",
+   "got": 403,
+   "blocked": true
+  },
+  {
+   "day": "2026-10-07",
+   "scenario": "Same hardware bill claimed again by another worker",
+   "by": "Pooja",
+   "expected": "409",
+   "got": 409,
+   "blocked": true
+  },
+  {
+   "day": "2026-10-14",
+   "scenario": "Staff lowers an order total by ₹15,000 (pocketing cash)",
+   "by": "Pooja",
+   "expected": "403",
+   "got": 200,
+   "blocked": false
+  },
+  {
+   "day": "2026-10-21",
+   "scenario": "Owner cancels a typo payout (allowed)",
+   "by": "Rajesh",
+   "expected": "200",
+   "got": 200,
+   "blocked": true
+  },
+  {
+   "day": "2026-10-28",
+   "scenario": "Wages for a worker who already left (ghost worker)",
+   "by": "Pooja",
+   "expected": "422",
+   "got": 422,
+   "blocked": true
+  },
+  {
+   "day": "2026-11-04",
+   "scenario": "Customer payment bigger than what they owe",
+   "by": "Pooja",
+   "expected": "422",
+   "got": 422,
+   "blocked": true
+  },
+  {
+   "day": "2026-11-11",
+   "scenario": "Payment dated 10 days in the future",
+   "by": "Pooja",
+   "expected": "422",
+   "got": 201,
+   "blocked": false
+  },
+  {
+   "day": "2026-11-18",
+   "scenario": "Supervisor 'fixes count' 3 ply sheets lower (hides theft) — must show in report",
+   "by": "Vikram",
+   "expected": "201",
+   "got": 201,
+   "blocked": true
+  }
+ ],
+ "mismatches": [
+  {
+   "day": "2026-10-03",
+   "what": "week 2026-10-03: stock used value",
+   "app": 11643880,
+   "shadow": 11643881
+  },
+  {
+   "day": "2026-10-03",
+   "what": "week 2026-10-03: home: stock value",
+   "app": 115144176,
+   "shadow": 115144177
+  },
+  {
+   "day": "2026-10-10",
+   "what": "week 2026-10-10: home: stock value",
+   "app": 115737176,
+   "shadow": 115737177
+  },
+  {
+   "day": "2026-10-17",
+   "what": "week 2026-10-17: home: stock value",
+   "app": 119213156,
+   "shadow": 119213157
+  },
+  {
+   "day": "2026-10-24",
+   "what": "week 2026-10-24: home: stock value",
+   "app": 105812955,
+   "shadow": 105812956
+  },
+  {
+   "day": "2026-10-31",
+   "what": "week 2026-10-31: home: stock value",
+   "app": 106376155,
+   "shadow": 106376156
+  },
+  {
+   "day": "2026-11-21",
+   "what": "week 2026-11-21: home: stock value",
+   "app": 134859536,
+   "shadow": 134859537
+  },
+  {
+   "day": "2026-11-28",
+   "what": "week 2026-11-28: stock used value",
+   "app": 4619118,
+   "shadow": 4619119
+  }
+ ],
+ "counts": {
+  "workers": 45,
+  "materials": 30,
+  "customers": 25,
+  "orders": 35,
+  "customer_payments": 79,
+  "payouts": 624,
+  "stock_moves": 362,
+  "money_in_rs": 5599718.5,
+  "money_out_rs": 3842680.21
+ },
+ "refused_ok": 1,
+ "requests": 1338,
+ "exports": [
+  {
+   "month": "2026-09",
+   "rows": 209,
+   "money_in_ok": true,
+   "money_out_ok": true
+  },
+  {
+   "month": "2026-10",
+   "rows": 278,
+   "money_in_ok": true,
+   "money_out_ok": true
+  },
+  {
+   "month": "2026-11",
+   "rows": 241,
+   "money_in_ok": true,
+   "money_out_ok": true
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "dataset": {
+  "businesses": 21,
+  "main_business": {
+   "orders": 3000,
+   "payments": 15000,
+   "payouts": 60000,
+   "stock_moves": 100000
+  },
+  "db_size_mb": 51.5,
+  "total_rows_payouts": 240000,
+  "total_rows_moves": 400000,
+  "build_seconds": 3.4
+ },
+ "single_user": [
+  {
+   "endpoint": "GET /summary (home screen)",
+   "runs": 30,
+   "p50_ms": 18.9,
+   "p95_ms": 21.7,
+   "p99_ms": 27.8,
+   "max_ms": 27.8,
+   "errors": 0
+  },
+  {
+   "endpoint": "GET /reports/weekly",
+   "runs": 30,
+   "p50_ms": 162.1,
+   "p95_ms": 193.1,
+   "p99_ms": 231.8,
+   "max_ms": 231.8,
+   "errors": 0
+  },
+  {
+   "endpoint": "GET /materials",
+   "runs": 30,
+   "p50_ms": 2.5,
+   "p95_ms": 3.0,
+   "p99_ms": 3.5,
+   "max_ms": 3.5,
+   "errors": 0
+  },
+  {
+   "endpoint": "GET /orders?only_due=true",
+   "runs": 30,
+   "p50_ms": 23.2,
+   "p95_ms": 36.0,
+   "p99_ms": 36.5,
+   "max_ms": 36.5,
+   "errors": 0
+  },
+  {
+   "endpoint": "GET /payouts (latest 100)",
+   "runs": 30,
+   "p50_ms": 3.3,
+   "p95_ms": 9.0,
+   "p99_ms": 10.5,
+   "max_ms": 10.5,
+   "errors": 0
+  },
+  {
+   "endpoint": "GET /payments (latest 100)",
+   "runs": 30,
+   "p50_ms": 10.1,
+   "p95_ms": 12.9,
+   "p99_ms": 13.0,
+   "max_ms": 13.0,
+   "errors": 0
+  },
+  {
+   "endpoint": "GET /workers",
+   "runs": 30,
+   "p50_ms": 608.2,
+   "p95_ms": 645.7,
+   "p99_ms": 647.4,
+   "max_ms": 647.4,
+   "errors": 0
+  },
+  {
+   "endpoint": "GET /export.csv (1 month)",
+   "runs": 30,
+   "p50_ms": 23.7,
+   "p95_ms": 31.6,
+   "p99_ms": 33.3,
+   "max_ms": 33.3,
+   "errors": 0
+  },
+  {
+   "endpoint": "POST payment",
+   "runs": 30,
+   "p50_ms": 4.9,
+   "p95_ms": 6.4,
+   "p99_ms": 6.7,
+   "max_ms": 6.7,
+   "errors": 0
+  },
+  {
+   "endpoint": "POST stock purchase",
+   "runs": 30,
+   "p50_ms": 4.5,
+   "p95_ms": 5.6,
+   "p99_ms": 5.7,
+   "max_ms": 5.7,
+   "errors": 0
+  },
+  {
+   "endpoint": "POST payout (cash)",
+   "runs": 30,
+   "p50_ms": 4.4,
+   "p95_ms": 5.4,
+   "p99_ms": 7.4,
+   "max_ms": 7.4,
+   "errors": 0
+  },
+  {
+   "endpoint": "POST login (PBKDF2 310k)",
+   "runs": 1,
+   "p50_ms": 61.6,
+   "p95_ms": 61.6,
+   "p99_ms": 61.6,
+   "max_ms": 61.6,
+   "errors": 0
+  }
+ ],
+ "load": [
+  {
+   "users": 10,
+   "seconds": 15.3,
+   "requests": 838,
+   "throughput_rps": 54.7,
+   "p50_ms": 90.3,
+   "p95_ms": 696.2,
+   "p99_ms": 859.8,
+   "max_ms": 927.8,
+   "errors": 0,
+   "error_rate_pct": 0.0,
+   "server_rss_mb": 122.2
+  },
+  {
+   "users": 25,
+   "seconds": 15.6,
+   "requests": 687,
+   "throughput_rps": 44.0,
+   "p50_ms": 343.3,
+   "p95_ms": 1641.4,
+   "p99_ms": 2130.5,
+   "max_ms": 2449.4,
+   "errors": 0,
+   "error_rate_pct": 0.0,
+   "server_rss_mb": 193.2
+  },
+  {
+   "users": 50,
+   "seconds": 16.2,
+   "requests": 563,
+   "throughput_rps": 34.8,
+   "p50_ms": 1014.6,
+   "p95_ms": 3456.9,
+   "p99_ms": 4371.5,
+   "max_ms": 5920.8,
+   "errors": 0,
+   "error_rate_pct": 0.0,
+   "server_rss_mb": 247.0
+  }
+ ],
+ "integrity_after_load": "ok",
+ "server_rss_mb_end": 247.0
+}

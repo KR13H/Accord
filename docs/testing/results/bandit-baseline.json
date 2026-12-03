@@ -1,0 +1,257 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-03T08:09:08Z",
+  "metrics": {
+    "./../deploy/workshop/backup.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 31,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "./routes/workshop_auth.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 289,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "./routes/workshop_routes.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 1,
+      "CONFIDENCE.MEDIUM": 8,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 9,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 917,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "./workshop_server.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 108,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "_totals": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 1,
+      "CONFIDENCE.MEDIUM": 8,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 9,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 1345,
+      "nosec": 0,
+      "skipped_tests": 0
+    }
+  },
+  "results": [
+    {
+      "code": "185         conn.executescript(SCHEMA_SQL)\n186         conn.execute(f\"INSERT INTO fw_payouts ({', '.join(keep)}) SELECT {', '.join(keep)} FROM fw_payouts_old\")\n187         conn.execute(\"DROP TABLE fw_payouts_old\")\n",
+      "col_offset": 21,
+      "end_col_offset": 111,
+      "filename": "./routes/workshop_routes.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 186,
+      "line_range": [
+        186
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "438     out_rows = conn.execute(\n439         f\"\"\"SELECT purpose, SUM(amount_paise) AS t, COUNT(*) AS n FROM fw_payouts p\n440             WHERE business_id = ? AND {LIVE} AND paid_on BETWEEN ? AND ? GROUP BY purpose\"\"\",\n441         (business_id, s, e),\n",
+      "col_offset": 8,
+      "end_col_offset": 92,
+      "filename": "./routes/workshop_routes.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 439,
+      "line_range": [
+        439,
+        440
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "444     top_payees = conn.execute(\n445         f\"\"\"SELECT COALESCE(w.name, p.payee_name) AS name, SUM(p.amount_paise) AS t\n446             FROM fw_payouts p LEFT JOIN fw_workers w ON w.id = p.worker_id\n447             WHERE p.business_id = ? AND {LIVE} AND p.paid_on BETWEEN ? AND ?\n448             GROUP BY COALESCE(CAST(p.worker_id AS TEXT), 'shop:' || lower(p.payee_name)) ORDER BY t DESC LIMIT 5\"\"\",\n449         (business_id, s, e),\n",
+      "col_offset": 8,
+      "end_col_offset": 115,
+      "filename": "./routes/workshop_routes.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 445,
+      "line_range": [
+        445,
+        446,
+        447,
+        448
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "599         try:\n600             sql = \"SELECT * FROM fw_materials WHERE business_id = ?\" + (\"\" if include_archived else \" AND archived = 0\")\n601             items = [_material(r) for r in conn.execute(sql + \" ORDER BY category, name\", (user.business_id,)).fetchall()]\n",
+      "col_offset": 18,
+      "end_col_offset": 68,
+      "filename": "./routes/workshop_routes.py",
+      "issue_confidence": "LOW",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 600,
+      "line_range": [
+        600
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "637             if sets:\n638                 conn.execute(f\"UPDATE fw_materials SET {', '.join(sets)}, updated_at = ? WHERE id = ?\", (*values, _now(), material_id))\n639                 conn.commit()\n",
+      "col_offset": 29,
+      "end_col_offset": 102,
+      "filename": "./routes/workshop_routes.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 638,
+      "line_range": [
+        638
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "794             if sets:\n795                 conn.execute(f\"UPDATE fw_orders SET {', '.join(sets)}, updated_at = ? WHERE id = ?\", (*values, _now(), order_id))\n796                 conn.commit()\n",
+      "col_offset": 29,
+      "end_col_offset": 99,
+      "filename": "./routes/workshop_routes.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 795,
+      "line_range": [
+        795
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "871             if sets:\n872                 conn.execute(f\"UPDATE fw_workers SET {', '.join(sets)} WHERE id = ?\", (*values, worker_id))\n873                 conn.commit()\n",
+      "col_offset": 29,
+      "end_col_offset": 84,
+      "filename": "./routes/workshop_routes.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 872,
+      "line_range": [
+        872
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "978         try:\n979             row = conn.execute(f\"SELECT id, voided_at FROM {table} WHERE id = ? AND business_id = ?\", (row_id, user.business_id)).fetchone()\n980             if row is None:\n",
+      "col_offset": 31,
+      "end_col_offset": 100,
+      "filename": "./routes/workshop_routes.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 979,
+      "line_range": [
+        979
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "983                 raise HTTPException(status_code=409, detail=\"already cancelled\")\n984             conn.execute(f\"UPDATE {table} SET voided_at = ?, voided_by = ?, void_reason = ? WHERE id = ?\",\n985                          (_now(), user.id, reason.strip(), row_id))\n",
+      "col_offset": 25,
+      "end_col_offset": 105,
+      "filename": "./routes/workshop_routes.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 984,
+      "line_range": [
+        984
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    }
+  ]
+}

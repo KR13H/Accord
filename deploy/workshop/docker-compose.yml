@@ -1,0 +1,40 @@
+# Accord Workshop on one small server: app + Caddy (free automatic HTTPS).
+# Usage (on the server, from the repo root):
+#   cp deploy/workshop/.env.example deploy/workshop/.env   # then edit DOMAIN
+#   docker compose -f deploy/workshop/docker-compose.yml up -d --build
+services:
+  app:
+    build:
+      context: ../..
+      dockerfile: deploy/workshop/Dockerfile
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - workshop-data:/data
+    expose:
+      - "8000"            # only Caddy can reach the app; it is not open to the internet
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    env_file: .env
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - app
+
+volumes:
+  workshop-data:
+  caddy-data:
+  caddy-config:

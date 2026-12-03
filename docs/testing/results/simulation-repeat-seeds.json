@@ -1,0 +1,72 @@
+[
+ {
+  "seed": 11,
+  "orders": 34,
+  "payments": 75,
+  "payouts": 586,
+  "stock_moves": 320,
+  "money_in_rs": 4592342.4,
+  "money_out_rs": 3489544.2,
+  "checks": 286,
+  "checks_passed": 286,
+  "mismatches": 0,
+  "attacks": 12,
+  "attacks_blocked": 12
+ },
+ {
+  "seed": 222,
+  "orders": 34,
+  "payments": 67,
+  "payouts": 624,
+  "stock_moves": 348,
+  "money_in_rs": 3712677.8,
+  "money_out_rs": 3477546.68,
+  "checks": 286,
+  "checks_passed": 286,
+  "mismatches": 0,
+  "attacks": 12,
+  "attacks_blocked": 12
+ },
+ {
+  "seed": 3333,
+  "orders": 28,
+  "payments": 56,
+  "payouts": 601,
+  "stock_moves": 350,
+  "money_in_rs": 5189030.15,
+  "money_out_rs": 3416496.85,
+  "checks": 286,
+  "checks_passed": 286,
+  "mismatches": 0,
+  "attacks": 12,
+  "attacks_blocked": 12
+ },
+ {
+  "seed": 44444,
+  "orders": 35,
+  "payments": 82,
+  "payouts": 608,
+  "stock_moves": 356,
+  "money_in_rs": 7196370.45,
+  "money_out_rs": 3409230.0,
+  "checks": 286,
+  "checks_passed": 286,
+  "mismatches": 0,
+  "attacks": 12,
+  "attacks_blocked": 12
+ },
+ {
+  "seed": 555555,
+  "orders": 34,
+  "payments": 73,
+  "payouts": 613,
+  "stock_moves": 340,
+  "money_in_rs": 6044469.5,
+  "money_out_rs": 3547284.6,
+  "checks": 286,
+  "checks_passed": 286,
+  "mismatches": 0,
+  "attacks": 12,
+  "attacks_blocked": 12
+ }
+]

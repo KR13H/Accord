@@ -101,6 +101,7 @@ from routes.support_routes import router as support_router
 from routes.tds_routes import create_phase7_router
 from routes.vendor_routes import create_vendor_router
 from routes.webhook_routes import create_webhook_router
+from routes.workshop_routes import create_workshop_router
 from websockets.sme_sync import create_sme_sync_router
 try:
     from services.approval_service import (
@@ -4085,6 +4086,7 @@ app.include_router(create_otp_auth_router(get_conn))
 app.include_router(create_gstn_sandbox_router(get_conn, require_role, require_admin_id))
 app.include_router(create_superadmin_router(get_conn))
 app.include_router(create_sme_sync_router())
+app.include_router(create_workshop_router(get_conn))
 
 
 def biometric_signature(admin_id: int, action: str, issued_at_unix: int) -> str:

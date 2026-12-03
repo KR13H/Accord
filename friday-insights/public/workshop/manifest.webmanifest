@@ -1,0 +1,16 @@
+{
+  "name": "Accord Workshop",
+  "short_name": "Workshop",
+  "description": "Stock, payments and labour for a furniture workshop",
+  "start_url": "/workshop.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f3ea",
+  "theme_color": "#f7f3ea",
+  "icons": [
+    { "src": "/workshop/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/workshop/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/workshop/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
