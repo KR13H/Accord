@@ -4,7 +4,8 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$ROOT_DIR"
 
-export DATABASE_URL="${DATABASE_URL:-postgresql+psycopg://accord:accord@localhost:5432/accord}"
+: "${DATABASE_URL:?Set DATABASE_URL first, e.g. export DATABASE_URL=postgresql+psycopg://accord:<password>@localhost:5432/accord}"
+export DATABASE_URL
 PYTHON_BIN="$ROOT_DIR/.venv/bin/python"
 PIP_BIN="$ROOT_DIR/.venv/bin/pip"
 

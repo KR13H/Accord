@@ -3,6 +3,7 @@ import hashlib
 import hmac
 import json
 import math
+import os
 import re
 import sqlite3
 import time
@@ -20,7 +21,8 @@ TALLY_URL = "http://127.0.0.1:9000"
 DB_PATH = "extractor_outbox.db"
 CLOUD_URL = "https://example.com/ingest"
 HTTP_TIMEOUT_SEC = 15
-HMAC_SECRET = "DEMO_SECRET_KEY_123"
+# Signing key shared with the cloud. Set it in the environment; never write it in code.
+HMAC_SECRET = os.environ.get("ACCORD_TALLY_HMAC_SECRET", "")
 BALANCE_TOLERANCE = Decimal("0.00")
 
 
@@ -416,6 +418,8 @@ def build_signed_envelope(payload: Dict[str, Any], secret: str) -> Dict[str, Any
 
 
 def upload_payload(cloud_url: str, payload: Dict[str, Any], timeout: int = HTTP_TIMEOUT_SEC) -> None:
+    if not HMAC_SECRET:
+        raise RuntimeError("Set ACCORD_TALLY_HMAC_SECRET before uploading to the cloud.")
     envelope = build_signed_envelope(payload, HMAC_SECRET)
     body = canonical_json(envelope).encode("utf-8")
     req = Request(
